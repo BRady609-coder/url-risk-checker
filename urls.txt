@@ -1,0 +1,8 @@
+# Invented lab addresses only. The checker must not be given real links.
+https://www.example.com/help
+http://login.example.com/verify-account
+https://lab@192.0.2.15/login
+https://secure-update-login-account.example/reset
+https://xn--exmple-cua.example/signin
+https://a.b.c.d.login.example.com:8443/update?next=billing
+https://notes.example-test.invalid/login
